@@ -14,3 +14,15 @@ We have three new Ansible modules to deploy GlusterFS clusters:
 
 These modules will be communicating with the GlusterFS clusters using the REST API. 
 gluster-ansible uses the GlusterFS modules to create trusted storage pools, volumes, and setting up Geo-Replication sessions.
+
+## Roles
+
+The following roles are planned for GlusterFS cluster management.
+
+The roles are classified into following categories, which will have sub-roles (if necessary) for specific task, which are explained in detail in their respective repositories.
+
+* [gluster.infra](https://github.com/gluster/gluster-ansible-infra)
+* [gluster.cluster](https://github.com/gluster/gluster-ansible-cluster)
+* [gluster.features](https://github.com/gluster/gluster-ansible-features)
+* gluster.repositories
+* gluster.maintenance
