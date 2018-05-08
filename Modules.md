@@ -2,8 +2,8 @@ The release of GlusterD2 with GlusterFS 4.0 changes the way we create/modify/del
 
 We have three new Ansible modules to deploy GlusterFS clusters:
 
-* gluster_peer_v2
-* gluster_volume_v2
-* gluster_georep_v2
+* glusterfs_peer_v2
+* glusterfs_volume_v2
+* glusterfs_georep_v2
 
 These modules will be communicating with the GlusterFS clusters using the REST API.
