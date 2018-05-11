@@ -22,7 +22,9 @@ Create, start, stop, delete, or configure GlusterFS volumes
 | disperse_count |||Disperse count for the volume|
 | redundancy_count ||| Redundancy count for the disperse volume. |
 | data_count ||| Disperse data count for the disperse volume. |
-
+| add_brick ||| Add bricks to the volume. |
+| remove_brick |||Remove bricks from the cluster.|
+| replace_brick |||Replace bricks from the cluster.|
 
 ### Notes
 
