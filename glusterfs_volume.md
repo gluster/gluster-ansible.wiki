@@ -14,7 +14,7 @@ Create, start, stop, delete, or configure GlusterFS volumes
 | state | present / absent / started / stopped  | NONE  | Create, delete, start, stop a volume |
 | start_on_create | yes/no | yes | Whether to start the volume upon creation. |
 | hosts | | | List of ip addresses or hostnames which will form the volume. Optionally each host can have a brick separated by a colon. For eg. 10.0.0.1:/mnt/brick. |
-| bricks | | | List of comma separated bricks. If a single brick is present, the same brick name is used with all the hosts. If more than one brick is present then the number of bricks has to match the number of hosts. |
+| bricks | | | List of comma separated bricks. If a single brick is present, the same brick name is used with all the hosts. If more than one brick is present then multiple bricks are used for every node. |
 | force | yes / no | no | Force while starting/stopping/creating/deleting volume |
 | transport | tcp / rdma / tcp,rdma | tcp | Transport type of the volume |
 | replica_count | 2 / 3 || Replica count for creating a distributed replicate volume |
