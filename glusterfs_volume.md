@@ -27,10 +27,10 @@ Create, start, stop, delete, or configure GlusterFS volumes
 
 **Notes**
 
-* If options is present state can be one of present, started, stopped.
+* If _options_ is specified, state can be one of present, started, stopped.
   - If the state is present, the volume is created and options are set.
-  - If the state is started, the options are set on the volume and volume is started stated.
-  - If the state is stopped, the options are set and the volume is left in stopped state.
+  - If the state is started, the options are set on the volume and volume is started.
+  - If the state is stopped, the options are set and the volume is stopped.
 
 * If disperse_count is provided, disperse_redundancy and disperse_data are optional.
 * If disperse_redundancy is provided then disperse_data is mandatory and disperse_count is optional.
