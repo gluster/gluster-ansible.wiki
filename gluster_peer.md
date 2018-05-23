@@ -22,7 +22,7 @@ Create, add or delete nodes to/from a Trusted Storage Pool
 
 ```
 - name: Create a trusted storage pool
-  gluster_pool:
+  gluster_peer:
         state: present
         nodes:
              - 10.0.1.5
