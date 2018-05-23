@@ -31,7 +31,7 @@ Create, add or delete nodes to/from a Trusted Storage Pool
 
 ```
 - name: Create a trusted storage pool
-  gluster_pool:
+  gluster_peer:
         state: present
         nodes: 10.0.0.1,10.0.1.2,10.0.1.3,10.0.1.4
 ```
@@ -39,7 +39,7 @@ Create, add or delete nodes to/from a Trusted Storage Pool
 
 ```
 - name: Delete a node from the trusted storage pool
-  gluster_pool:
+  gluster_peer:
          state: absent
          nodes:
               - 10.0.1.10
@@ -47,7 +47,7 @@ Create, add or delete nodes to/from a Trusted Storage Pool
 
 ```
 - name: Delete a node from the trusted storage pool by force
-  gluster_pool:
+  gluster_peer:
          state: absent
          nodes:
               - 10.0.0.1
