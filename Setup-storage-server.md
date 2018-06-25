@@ -1,6 +1,8 @@
 ### Subscribe to RHSM and register to channels
 
-To provision bare-metal hosts or VMs using gluster-ansible, use the role gluster.repositories and do a layered install. User is expected to have **username**, **password**, **pool-id** for the RHSM registration. Refer [gluster.repositories](https://github.com/sac/gluster-ansible-repositories).
+To provision bare-metal hosts or VMs using gluster-ansible, use the role gluster.repositories and do a layered install. User is expected to have **username**, **password**, **pool-id** for the RHSM registration. 
+
+Note: It is assumed that the VMs or the bare-metal hosts are installed with RHEL 7.x
 
 Subscribe to RHSM and register to channels
 ```
@@ -22,5 +24,5 @@ Subscribe to RHSM and register to channels
   roles:
     - gluster.repos
 ```
-Note: It is assumed that the VMs or the bare-metal hosts are installed with RHEL 7.x
 
+For a detailed description and available role variables and tags refer to: [gluster.repositories](https://github.com/gluster/gluster-ansible-repositories)
