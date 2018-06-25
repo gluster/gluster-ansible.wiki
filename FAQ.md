@@ -1,4 +1,7 @@
-[### How do I provision bare-metal hosts or VMs with Red Hat Gluster Storage using gluster-ansible?]()
-[### How do I set up `Trusted Storage Pools' using Ansible?]()
-[### How do I configure bricks to create a volume using gluster-ansible?]()
-[### How do I create a highly available NFS share that is backed by an arbitrated volume?]()
+[How do I provision bare-metal hosts or VMs with Red Hat Gluster Storage using gluster-ansible?]()
+
+[How do I set up `Trusted Storage Pools' using Ansible?]()
+
+[How do I configure bricks to create a volume using gluster-ansible?]()
+
+[How do I create a highly available NFS share that is backed by an arbitrated volume?]()
