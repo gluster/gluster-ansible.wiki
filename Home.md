@@ -2,6 +2,8 @@
 
 gluster-ansible provides roles to setup and maintain GlusterFS clusters. The goal of the project is to make it easy for the administrator to deploy and maintain the GlusterFS cluster. This is achieved by requiring the user to provide very minimum number of inputs.
 
+Refer the [FAQ](https://github.com/gluster/gluster-ansible/wiki/FAQ) for documentation on common usecases.
+
 ## Modules
 
 The release of GlusterD2 with GlusterFS 4.0 changes the way we create/modify/delete GlusterFS clusters. GlusterD2 provides REST API for GlusterFS cluster manipulation.
