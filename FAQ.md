@@ -5,3 +5,5 @@
 [How do I configure bricks to create a volume using gluster-ansible?](https://github.com/gluster/gluster-ansible/wiki/Brick-creation)
 
 [How do I create a highly available NFS share that is backed by an arbitrated volume?](https://github.com/gluster/gluster-ansible/wiki/Highly-available-NFS-Share)
+
+[How do I create a highly available NFS share that is backed by a dispersed volume?](https://github.com/gluster/gluster-ansible/wiki/NFS-Ganesha-share-with-disperse-volume)
