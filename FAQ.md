@@ -1,6 +1,6 @@
 [How do I provision bare-metal hosts or VMs with Red Hat Gluster Storage using gluster-ansible?](https://github.com/gluster/gluster-ansible/wiki/Setup-storage-server)
 
-[How do I set up `Trusted Storage Pools' using Ansible?]()
+[How do I set up `Trusted Storage Pools' using Ansible?](https://github.com/gluster/gluster-ansible/wiki/Trusted-Storage-Pool)
 
 [How do I configure bricks to create a volume using gluster-ansible?]()
 
