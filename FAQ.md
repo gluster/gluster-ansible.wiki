@@ -2,6 +2,6 @@
 
 [How do I set up `Trusted Storage Pools' using Ansible?](https://github.com/gluster/gluster-ansible/wiki/Trusted-Storage-Pool)
 
-[How do I configure bricks to create a volume using gluster-ansible?]()
+[How do I configure bricks to create a volume using gluster-ansible?](https://github.com/gluster/gluster-ansible/wiki/Brick-creation)
 
 [How do I create a highly available NFS share that is backed by an arbitrated volume?]()
