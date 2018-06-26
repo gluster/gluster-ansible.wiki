@@ -7,3 +7,5 @@
 [How do I create a highly available NFS share that is backed by an arbitrated volume?](https://github.com/gluster/gluster-ansible/wiki/Highly-available-NFS-Share)
 
 [How do I create a highly available NFS share that is backed by a dispersed volume?](https://github.com/gluster/gluster-ansible/wiki/NFS-Ganesha-share-with-disperse-volume)
+
+[How do I create a highly available NFS share that is backed by a replica 3 volume?](https://github.com/gluster/gluster-ansible/wiki/NFS-Ganesha-share-with-replica-3-volume)
