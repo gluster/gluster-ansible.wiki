@@ -15,3 +15,5 @@
 [How do I create a highly available SMB share that is backed by a replica 3 volume?](https://github.com/gluster/gluster-ansible/wiki/Highly-available-SMB-share-on-replica-3-volume)
 
 [How do I create a highly available SMB share that is backed by a dispersed volume?](https://github.com/gluster/gluster-ansible/wiki/Highly-available-SMB-share-on-disperse-volume)
+
+[How do I apply a list of volume options to a specified volume?](https://github.com/gluster/gluster-ansible/wiki/Apply-a-list-of-volume-options)
