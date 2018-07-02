@@ -17,3 +17,5 @@
 [How do I create a highly available SMB share that is backed by a dispersed volume?](https://github.com/gluster/gluster-ansible/wiki/Highly-available-SMB-share-on-disperse-volume)
 
 [How do I apply a list of volume options to a specified volume?](https://github.com/gluster/gluster-ansible/wiki/Apply-a-list-of-volume-options)
+
+[How do I set quota on a directory and on multiple directories?](https://github.com/gluster/gluster-ansible/wiki/Setting-quota-on-directories)
